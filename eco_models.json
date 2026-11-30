@@ -1,7 +1,7 @@
 {
  "version": 2,
- "source": "mlco2/ecologits@0.11.3",
- "generated": "2026-11-23",
+ "source": "mlco2/ecologits@0.12.0",
+ "generated": "2026-11-30",
  "defaults": {
   "zone": "WOR",
   "pue": {
@@ -201,7 +201,7 @@
    "wue": 3.908
   },
   "CAF": {
-   "gwp": 0.0,
+   "gwp": 0.024,
    "adpe": 1.349e-08,
    "pe": 2.5871,
    "wue": 3.908
@@ -1382,6 +1382,10 @@
    "zone": "USA",
    "provider": "bedrock-mantle"
   },
+  "alibaba/qwen3-embedding-0.6b": {
+   "skip": true,
+   "source": "task:Text Embeddings"
+  },
   "alibaba/qwen3.8-27b": {
    "total": {
     "min": 27.781,
@@ -1395,6 +1399,38 @@
    "source": "hf:Qwen/Qwen3.8-27B@3756181",
    "zone": "USA",
    "provider": "workers-ai"
+  },
+  "baai/bge-base-en-v1.5": {
+   "skip": true,
+   "source": "task:Text Embeddings"
+  },
+  "baai/bge-large-en-v1.5": {
+   "skip": true,
+   "source": "task:Text Embeddings"
+  },
+  "baai/bge-m3": {
+   "skip": true,
+   "source": "task:Text Embeddings"
+  },
+  "baai/bge-small-en-v1.5": {
+   "skip": true,
+   "source": "task:Text Embeddings"
+  },
+  "bge-base-en-v1.5": {
+   "skip": true,
+   "source": "task:Text Embeddings"
+  },
+  "bge-large-en-v1.5": {
+   "skip": true,
+   "source": "task:Text Embeddings"
+  },
+  "bge-m3": {
+   "skip": true,
+   "source": "task:Text Embeddings"
+  },
+  "bge-small-en-v1.5": {
+   "skip": true,
+   "source": "task:Text Embeddings"
   },
   "black-forest-labs/flux-1-schnell": {
    "skip": true,
@@ -2174,6 +2210,10 @@
    "zone": "USA",
    "provider": "bedrock-mantle"
   },
+  "qwen3-embedding-0.6b": {
+   "skip": true,
+   "source": "task:Text Embeddings"
+  },
   "qwen3-vl-235b-a22b-instruct": {
    "total": {
     "min": 235,
@@ -2561,8 +2601,22 @@
     "max": 400.0
    },
    "confidence": "estimated",
-   "tps": 51.0,
-   "ttft": 3.89
+   "tps": 59.0,
+   "ttft": 1.85
+  },
+  {
+   "match": "claude-fable-5-2",
+   "total": {
+    "min": 1072.0,
+    "max": 1072.0
+   },
+   "active": {
+    "min": 107.2,
+    "max": 320.0
+   },
+   "confidence": "estimated",
+   "tps": 139.8,
+   "ttft": 3.43
   },
   {
    "match": "claude-fable-latest",
@@ -2588,8 +2642,8 @@
     "max": 35.0
    },
    "confidence": "estimated",
-   "tps": 79.0,
-   "ttft": 0.5
+   "tps": 90.0,
+   "ttft": 0.4
   },
   {
    "match": "claude-haiku-4-5-20251001",
@@ -2602,8 +2656,8 @@
     "max": 35.0
    },
    "confidence": "estimated",
-   "tps": 79.0,
-   "ttft": 0.5
+   "tps": 90.0,
+   "ttft": 0.4
   },
   {
    "match": "claude-haiku-5-5",
@@ -2616,8 +2670,8 @@
     "max": 35.0
    },
    "confidence": "estimated",
-   "tps": 147.0,
-   "ttft": 1.75
+   "tps": 155.0,
+   "ttft": 1.34
   },
   {
    "match": "claude-haiku-latest",
@@ -2656,8 +2710,8 @@
     "max": 200.0
    },
    "confidence": "estimated",
-   "tps": 30.5,
-   "ttft": 5.03
+   "tps": 38.0,
+   "ttft": 1.2
   },
   {
    "match": "claude-opus-4-5-20251101",
@@ -2670,8 +2724,8 @@
     "max": 200.0
    },
    "confidence": "estimated",
-   "tps": 30.5,
-   "ttft": 5.03
+   "tps": 38.0,
+   "ttft": 1.2
   },
   {
    "match": "claude-opus-4-6",
@@ -2684,8 +2738,8 @@
     "max": 200.0
    },
    "confidence": "estimated",
-   "tps": 35.0,
-   "ttft": 1.95
+   "tps": 32.0,
+   "ttft": 1.69
   },
   {
    "match": "claude-opus-4-7",
@@ -2698,8 +2752,8 @@
     "max": 200.0
    },
    "confidence": "estimated",
-   "tps": 42.0,
-   "ttft": 1.75
+   "tps": 44.0,
+   "ttft": 1.28
   },
   {
    "match": "claude-opus-4-8",
@@ -2712,8 +2766,8 @@
     "max": 200.0
    },
    "confidence": "estimated",
-   "tps": 110.8,
-   "ttft": 0.87
+   "tps": 70.2,
+   "ttft": 0.8
   },
   {
    "match": "claude-opus-5",
@@ -2726,8 +2780,8 @@
     "max": 200.0
    },
    "confidence": "estimated",
-   "tps": 89.5,
-   "ttft": 1.84
+   "tps": 107.0,
+   "ttft": 2.23
   },
   {
    "match": "claude-opus-5-5",
@@ -2740,8 +2794,8 @@
     "max": 200.0
    },
    "confidence": "estimated",
-   "tps": 102.8,
-   "ttft": 2.68
+   "tps": 131.0,
+   "ttft": 2.27
   },
   {
    "match": "claude-opus-latest",
@@ -2780,8 +2834,8 @@
     "max": 132.0
    },
    "confidence": "estimated",
-   "tps": 42.0,
-   "ttft": 1.15
+   "tps": 46.0,
+   "ttft": 1.03
   },
   {
    "match": "claude-sonnet-4-5-20250929",
@@ -2794,8 +2848,8 @@
     "max": 132.0
    },
    "confidence": "estimated",
-   "tps": 42.0,
-   "ttft": 1.15
+   "tps": 46.0,
+   "ttft": 1.03
   },
   {
    "match": "claude-sonnet-4-6",
@@ -2808,8 +2862,8 @@
     "max": 132.0
    },
    "confidence": "estimated",
-   "tps": 40.0,
-   "ttft": 1.15
+   "tps": 41.0,
+   "ttft": 0.79
   },
   {
    "match": "claude-sonnet-5",
@@ -2835,8 +2889,8 @@
     "max": 88.0
    },
    "confidence": "estimated",
-   "tps": 102.0,
-   "ttft": 2.21
+   "tps": 104.0,
+   "ttft": 1.37
   },
   {
    "match": "claude-sonnet-latest",
@@ -3234,8 +3288,8 @@
     "max": 22.2
    },
    "confidence": "published",
-   "tps": 98.0,
-   "ttft": 0.38
+   "tps": 152.0,
+   "ttft": 0.32
   },
   {
    "match": "codestral-latest",
@@ -3286,8 +3340,8 @@
     "max": 111.0
    },
    "confidence": "published",
-   "tps": 51.5,
-   "ttft": 0.32
+   "tps": 82.0,
+   "ttft": 0.27
   },
   {
    "match": "command-a-plus-05-2026",
@@ -3300,8 +3354,8 @@
     "max": 25.0
    },
    "confidence": "estimated",
-   "tps": 141.0,
-   "ttft": 0.26
+   "tps": 157.0,
+   "ttft": 0.35
   },
   {
    "match": "command-a-reasoning-08-2025",
@@ -3363,8 +3417,8 @@
     "max": 32.3
    },
    "confidence": "published",
-   "tps": 38.5,
-   "ttft": 0.25
+   "tps": 34.0,
+   "ttft": 0.28
   },
   {
    "match": "command-r-plus",
@@ -3404,8 +3458,8 @@
     "max": 8.03
    },
    "confidence": "published",
-   "tps": 57.0,
-   "ttft": 0.24
+   "tps": 62.0,
+   "ttft": 0.22
   },
   {
    "match": "command-r7b-arabic-02-2025",
@@ -3672,7 +3726,7 @@
     "max": 132.0
    },
    "confidence": "estimated",
-   "ttft": 15.05
+   "ttft": 15.21
   },
   {
    "match": "gemini-2-5-flash-lite",
@@ -3725,8 +3779,8 @@
     "max": 105.0
    },
    "confidence": "estimated",
-   "tps": 107.0,
-   "ttft": 0.82
+   "tps": 106.0,
+   "ttft": 1.15
   },
   {
    "match": "gemini-3-1-flash-lite-preview",
@@ -3751,8 +3805,8 @@
     "max": 360.0
    },
    "confidence": "estimated",
-   "tps": 77.0,
-   "ttft": 3.12
+   "tps": 76.0,
+   "ttft": 3.19
   },
   {
    "match": "gemini-3-1-pro-preview-customtools",
@@ -3777,8 +3831,8 @@
     "max": 240.0
    },
    "confidence": "estimated",
-   "tps": 73.0,
-   "ttft": 4.18
+   "tps": 147.0,
+   "ttft": 1.55
   },
   {
    "match": "gemini-3-5-flash-lite",
@@ -3791,8 +3845,8 @@
     "max": 105.0
    },
    "confidence": "estimated",
-   "tps": 137.0,
-   "ttft": 1.05
+   "tps": 124.0,
+   "ttft": 0.77
   },
   {
    "match": "gemini-3-6-flash",
@@ -3805,8 +3859,8 @@
     "max": 200.0
    },
    "confidence": "estimated",
-   "tps": 110.5,
-   "ttft": 1.74
+   "tps": 117.0,
+   "ttft": 1.53
   },
   {
    "match": "gemini-3-7-flash",
@@ -3819,8 +3873,8 @@
     "max": 200.0
    },
    "confidence": "estimated",
-   "tps": 71.0,
-   "ttft": 3.01
+   "tps": 72.0,
+   "ttft": 2.67
   },
   {
    "match": "gemini-3-8-flash",
@@ -3833,8 +3887,8 @@
     "max": 200.0
    },
    "confidence": "estimated",
-   "tps": 74.0,
-   "ttft": 2.7
+   "tps": 72.0,
+   "ttft": 2.68
   },
   {
    "match": "gemini-3-flash-preview",
@@ -3847,8 +3901,8 @@
     "max": 300.0
    },
    "confidence": "estimated",
-   "tps": 86.0,
-   "ttft": 1.64
+   "tps": 84.0,
+   "ttft": 1.45
   },
   {
    "match": "gemini-3-pro-image-preview",
@@ -3863,40 +3917,102 @@
    "confidence": "estimated"
   },
   {
-   "match": "gemini-flash-latest",
+   "match": "gemini-4-argon",
    "total": {
-    "min": 440.0,
-    "max": 440.0
+    "min": 1200.0,
+    "max": 1200.0
    },
    "active": {
-    "min": 44.0,
-    "max": 132.0
+    "min": 120.0,
+    "max": 400.0
    },
-   "confidence": "estimated"
+   "confidence": "estimated",
+   "tps": 22.8,
+   "ttft": 5.19
+  },
+  {
+   "match": "gemini-4-carbon",
+   "total": {
+    "min": 1200.0,
+    "max": 1200.0
+   },
+   "active": {
+    "min": 120.0,
+    "max": 400.0
+   },
+   "confidence": "estimated",
+   "tps": 58.0,
+   "ttft": 4.11
+  },
+  {
+   "match": "gemini-4-hydrogen",
+   "total": {
+    "min": 187.5,
+    "max": 187.5
+   },
+   "active": {
+    "min": 18.75,
+    "max": 62.5
+   },
+   "confidence": "estimated",
+   "tps": 123.2,
+   "ttft": 2.76
+  },
+  {
+   "match": "gemini-4-neon",
+   "total": {
+    "min": 375.0,
+    "max": 375.0
+   },
+   "active": {
+    "min": 38.0,
+    "max": 112.0
+   },
+   "confidence": "estimated",
+   "tps": 78.0,
+   "ttft": 3.27
+  },
+  {
+   "match": "gemini-flash-latest",
+   "total": {
+    "min": 750.0,
+    "max": 750.0
+   },
+   "active": {
+    "min": 75.0,
+    "max": 200.0
+   },
+   "confidence": "estimated",
+   "tps": 72.0,
+   "ttft": 2.68
   },
   {
    "match": "gemini-flash-lite-latest",
    "total": {
-    "min": 8.0,
-    "max": 28.0
+    "min": 30.0,
+    "max": 105.0
    },
    "active": {
-    "min": 8.0,
-    "max": 28.0
+    "min": 30.0,
+    "max": 105.0
    },
-   "confidence": "estimated"
+   "confidence": "estimated",
+   "tps": 124.0,
+   "ttft": 0.77
   },
   {
    "match": "gemini-pro-latest",
    "total": {
-    "min": 2000.0,
-    "max": 2000.0
+    "min": 1200.0,
+    "max": 1200.0
    },
    "active": {
-    "min": 200.0,
-    "max": 600.0
+    "min": 120.0,
+    "max": 360.0
    },
-   "confidence": "estimated"
+   "confidence": "estimated",
+   "tps": 76.0,
+   "ttft": 3.19
   },
   {
    "match": "gemma-1-1-2b-it",
@@ -4430,8 +4546,8 @@
     "max": 4.0
    },
    "confidence": "estimated",
-   "tps": 20.0,
-   "ttft": 1.09
+   "tps": 70.0,
+   "ttft": 0.3
   },
   {
    "match": "gemma-4-31b",
@@ -4778,8 +4894,8 @@
     "max": 40.0
    },
    "confidence": "published",
-   "tps": 79.8,
-   "ttft": 2.24
+   "tps": 69.5,
+   "ttft": 1.67
   },
   {
    "match": "glm-5-3",
@@ -4834,184 +4950,6 @@
    "note": "GLM-5V turbo tier, anchored to Air-class"
   },
   {
-   "match": "gpt-3-5-turbo",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated",
-   "tps": 88.0,
-   "ttft": 0.71
-  },
-  {
-   "match": "gpt-3-5-turbo-0125",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-3-5-turbo-1106",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-3-5-turbo-16k",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated",
-   "tps": 95.0,
-   "ttft": 0.81
-  },
-  {
-   "match": "gpt-3-5-turbo-instruct",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-3-5-turbo-instruct-0914",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-35-turbo",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated",
-   "tps": 88.0,
-   "ttft": 0.71
-  },
-  {
-   "match": "gpt-35-turbo-0125",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-35-turbo-1106",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-35-turbo-16k",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated",
-   "tps": 95.0,
-   "ttft": 0.81
-  },
-  {
-   "match": "gpt-35-turbo-instruct",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-35-turbo-instruct-0914",
-   "total": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 20.0,
-    "max": 70.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-4",
-   "total": {
-    "min": 1760.0,
-    "max": 1760.0
-   },
-   "active": {
-    "min": 176.0,
-    "max": 528.0
-   },
-   "confidence": "estimated",
-   "tps": 46.0,
-   "ttft": 0.89
-  },
-  {
-   "match": "gpt-4-0613",
-   "total": {
-    "min": 1760.0,
-    "max": 1760.0
-   },
-   "active": {
-    "min": 176.0,
-    "max": 528.0
-   },
-   "confidence": "estimated"
-  },
-  {
    "match": "gpt-4-1",
    "total": {
     "min": 352.0,
@@ -5022,8 +4960,8 @@
     "max": 106.0
    },
    "confidence": "estimated",
-   "tps": 81.0,
-   "ttft": 1.02
+   "tps": 70.0,
+   "ttft": 1.09
   },
   {
    "match": "gpt-4-1-2025-04-14",
@@ -5036,8 +4974,8 @@
     "max": 106.0
    },
    "confidence": "estimated",
-   "tps": 81.0,
-   "ttft": 1.02
+   "tps": 70.0,
+   "ttft": 1.09
   },
   {
    "match": "gpt-4-1-mini",
@@ -5050,8 +4988,8 @@
     "max": 112.0
    },
    "confidence": "estimated",
-   "tps": 79.0,
-   "ttft": 0.93
+   "tps": 69.0,
+   "ttft": 0.95
   },
   {
    "match": "gpt-4-1-mini-2025-04-14",
@@ -5064,64 +5002,8 @@
     "max": 112.0
    },
    "confidence": "estimated",
-   "tps": 79.0,
-   "ttft": 0.93
-  },
-  {
-   "match": "gpt-4-1-nano",
-   "total": {
-    "min": 10.0,
-    "max": 37.0
-   },
-   "active": {
-    "min": 10.0,
-    "max": 37.0
-   },
-   "confidence": "estimated",
-   "tps": 83.0,
-   "ttft": 0.83
-  },
-  {
-   "match": "gpt-4-1-nano-2025-04-14",
-   "total": {
-    "min": 10.0,
-    "max": 37.0
-   },
-   "active": {
-    "min": 10.0,
-    "max": 37.0
-   },
-   "confidence": "estimated",
-   "tps": 83.0,
-   "ttft": 0.83
-  },
-  {
-   "match": "gpt-4-turbo",
-   "total": {
-    "min": 880.0,
-    "max": 880.0
-   },
-   "active": {
-    "min": 88.0,
-    "max": 264.0
-   },
-   "confidence": "estimated",
-   "tps": 23.0,
-   "ttft": 1.25
-  },
-  {
-   "match": "gpt-4-turbo-2024-04-09",
-   "total": {
-    "min": 880.0,
-    "max": 880.0
-   },
-   "active": {
-    "min": 88.0,
-    "max": 264.0
-   },
-   "confidence": "estimated",
-   "tps": 23.0,
-   "ttft": 1.25
+   "tps": 69.0,
+   "ttft": 0.95
   },
   {
    "match": "gpt-4o",
@@ -5134,22 +5016,8 @@
     "max": 132.0
    },
    "confidence": "estimated",
-   "tps": 74.0,
-   "ttft": 0.61
-  },
-  {
-   "match": "gpt-4o-2024-05-13",
-   "total": {
-    "min": 440.0,
-    "max": 440.0
-   },
-   "active": {
-    "min": 44.0,
-    "max": 132.0
-   },
-   "confidence": "estimated",
-   "tps": 44.5,
-   "ttft": 1.1
+   "tps": 67.0,
+   "ttft": 0.57
   },
   {
    "match": "gpt-4o-2024-08-06",
@@ -5162,8 +5030,8 @@
     "max": 132.0
    },
    "confidence": "estimated",
-   "tps": 40.0,
-   "ttft": 2.03
+   "tps": 59.0,
+   "ttft": 1.22
   },
   {
    "match": "gpt-4o-2024-11-20",
@@ -5176,8 +5044,8 @@
     "max": 132.0
    },
    "confidence": "estimated",
-   "tps": 95.0,
-   "ttft": 0.67
+   "tps": 136.0,
+   "ttft": 0.4
   },
   {
    "match": "gpt-4o-mini",
@@ -5190,8 +5058,8 @@
     "max": 28.0
    },
    "confidence": "estimated",
-   "tps": 79.0,
-   "ttft": 0.54
+   "tps": 72.0,
+   "ttft": 0.56
   },
   {
    "match": "gpt-4o-mini-2024-07-18",
@@ -5204,32 +5072,8 @@
     "max": 28.0
    },
    "confidence": "estimated",
-   "tps": 63.0,
-   "ttft": 0.53
-  },
-  {
-   "match": "gpt-4o-mini-search-preview",
-   "total": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "active": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-4o-mini-search-preview-2025-03-11",
-   "total": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "active": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "confidence": "estimated"
+   "tps": 64.0,
+   "ttft": 0.49
   },
   {
    "match": "gpt-4o-mini-transcribe",
@@ -5304,30 +5148,6 @@
    "confidence": "estimated"
   },
   {
-   "match": "gpt-4o-search-preview",
-   "total": {
-    "min": 440.0,
-    "max": 440.0
-   },
-   "active": {
-    "min": 44.0,
-    "max": 132.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-4o-search-preview-2025-03-11",
-   "total": {
-    "min": 440.0,
-    "max": 440.0
-   },
-   "active": {
-    "min": 44.0,
-    "max": 132.0
-   },
-   "confidence": "estimated"
-  },
-  {
    "match": "gpt-5",
    "total": {
     "min": 300.0,
@@ -5338,8 +5158,8 @@
     "max": 90.0
    },
    "confidence": "estimated",
-   "tps": 59.0,
-   "ttft": 5.13
+   "tps": 78.0,
+   "ttft": 5.18
   },
   {
    "match": "gpt-5-1",
@@ -5352,8 +5172,8 @@
     "max": 90.0
    },
    "confidence": "estimated",
-   "tps": 74.5,
-   "ttft": 0.97
+   "tps": 64.5,
+   "ttft": 1.26
   },
   {
    "match": "gpt-5-1-2025-11-13",
@@ -5366,56 +5186,8 @@
     "max": 90.0
    },
    "confidence": "estimated",
-   "tps": 74.5,
-   "ttft": 0.97
-  },
-  {
-   "match": "gpt-5-1-chat-latest",
-   "total": {
-    "min": 300.0,
-    "max": 300.0
-   },
-   "active": {
-    "min": 30.0,
-    "max": 90.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-5-1-codex",
-   "total": {
-    "min": 300.0,
-    "max": 300.0
-   },
-   "active": {
-    "min": 30.0,
-    "max": 90.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-5-1-codex-max",
-   "total": {
-    "min": 300.0,
-    "max": 300.0
-   },
-   "active": {
-    "min": 30.0,
-    "max": 90.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-5-1-codex-mini",
-   "total": {
-    "min": 25.0,
-    "max": 70.0
-   },
-   "active": {
-    "min": 25.0,
-    "max": 70.0
-   },
-   "confidence": "estimated"
+   "tps": 64.5,
+   "ttft": 1.26
   },
   {
    "match": "gpt-5-2",
@@ -5428,8 +5200,8 @@
     "max": 126.0
    },
    "confidence": "estimated",
-   "tps": 68.0,
-   "ttft": 2.41
+   "tps": 47.0,
+   "ttft": 1.84
   },
   {
    "match": "gpt-5-2-2025-12-11",
@@ -5442,32 +5214,8 @@
     "max": 126.0
    },
    "confidence": "estimated",
-   "tps": 68.0,
-   "ttft": 2.41
-  },
-  {
-   "match": "gpt-5-2-chat-latest",
-   "total": {
-    "min": 420.0,
-    "max": 420.0
-   },
-   "active": {
-    "min": 42.0,
-    "max": 126.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-5-2-codex",
-   "total": {
-    "min": 420.0,
-    "max": 420.0
-   },
-   "active": {
-    "min": 42.0,
-    "max": 126.0
-   },
-   "confidence": "estimated"
+   "tps": 45.0,
+   "ttft": 1.84
   },
   {
    "match": "gpt-5-2-pro",
@@ -5480,8 +5228,8 @@
     "max": 1512.0
    },
    "confidence": "estimated",
-   "tps": 19.0,
-   "ttft": 3.71
+   "tps": 10.0,
+   "ttft": 5.25
   },
   {
    "match": "gpt-5-2-pro-2025-12-11",
@@ -5494,8 +5242,8 @@
     "max": 1512.0
    },
    "confidence": "estimated",
-   "tps": 19.0,
-   "ttft": 3.71
+   "tps": 10.0,
+   "ttft": 5.25
   },
   {
    "match": "gpt-5-2025-08-07",
@@ -5508,20 +5256,8 @@
     "max": 90.0
    },
    "confidence": "estimated",
-   "tps": 59.0,
-   "ttft": 5.13
-  },
-  {
-   "match": "gpt-5-3-chat-latest",
-   "total": {
-    "min": 420.0,
-    "max": 420.0
-   },
-   "active": {
-    "min": 42.0,
-    "max": 126.0
-   },
-   "confidence": "estimated"
+   "tps": 78.0,
+   "ttft": 5.18
   },
   {
    "match": "gpt-5-3-codex",
@@ -5534,8 +5270,8 @@
     "max": 126.0
    },
    "confidence": "estimated",
-   "tps": 70.0,
-   "ttft": 2.29
+   "tps": 61.5,
+   "ttft": 1.9
   },
   {
    "match": "gpt-5-4",
@@ -5548,8 +5284,8 @@
     "max": 150.0
    },
    "confidence": "estimated",
-   "tps": 51.0,
-   "ttft": 1.56
+   "tps": 43.5,
+   "ttft": 1.17
   },
   {
    "match": "gpt-5-4-2026-03-05",
@@ -5562,8 +5298,8 @@
     "max": 150.0
    },
    "confidence": "estimated",
-   "tps": 51.0,
-   "ttft": 1.56
+   "tps": 44.5,
+   "ttft": 1.17
   },
   {
    "match": "gpt-5-4-mini",
@@ -5576,8 +5312,8 @@
     "max": 158.0
    },
    "confidence": "estimated",
-   "tps": 106.0,
-   "ttft": 1.04
+   "tps": 97.0,
+   "ttft": 1.85
   },
   {
    "match": "gpt-5-4-mini-2026-03-17",
@@ -5590,8 +5326,8 @@
     "max": 158.0
    },
    "confidence": "estimated",
-   "tps": 106.0,
-   "ttft": 1.04
+   "tps": 97.0,
+   "ttft": 1.85
   },
   {
    "match": "gpt-5-4-nano",
@@ -5604,8 +5340,8 @@
     "max": 58.0
    },
    "confidence": "estimated",
-   "tps": 95.5,
-   "ttft": 1.1
+   "tps": 75.8,
+   "ttft": 1.06
   },
   {
    "match": "gpt-5-4-nano-2026-03-17",
@@ -5618,8 +5354,8 @@
     "max": 58.0
    },
    "confidence": "estimated",
-   "tps": 95.5,
-   "ttft": 1.1
+   "tps": 75.8,
+   "ttft": 1.06
   },
   {
    "match": "gpt-5-4-pro",
@@ -5632,8 +5368,8 @@
     "max": 1800.0
    },
    "confidence": "estimated",
-   "tps": 9.0,
-   "ttft": 7.12
+   "tps": 22.0,
+   "ttft": 8.41
   },
   {
    "match": "gpt-5-4-pro-2026-03-05",
@@ -5646,8 +5382,8 @@
     "max": 1800.0
    },
    "confidence": "estimated",
-   "tps": 9.0,
-   "ttft": 7.12
+   "tps": 22.0,
+   "ttft": 8.41
   },
   {
    "match": "gpt-5-5",
@@ -5660,8 +5396,8 @@
     "max": 300.0
    },
    "confidence": "estimated",
-   "tps": 96.0,
-   "ttft": 4.03
+   "tps": 49.2,
+   "ttft": 2.06
   },
   {
    "match": "gpt-5-5-2026-04-23",
@@ -5674,8 +5410,8 @@
     "max": 300.0
    },
    "confidence": "estimated",
-   "tps": 96.0,
-   "ttft": 4.03
+   "tps": 49.2,
+   "ttft": 2.06
   },
   {
    "match": "gpt-5-5-pro",
@@ -5687,7 +5423,9 @@
     "min": 540.0,
     "max": 1800.0
    },
-   "confidence": "estimated"
+   "confidence": "estimated",
+   "tps": 9.0,
+   "ttft": 4.14
   },
   {
    "match": "gpt-5-5-pro-2026-04-23",
@@ -5699,7 +5437,9 @@
     "min": 540.0,
     "max": 1800.0
    },
-   "confidence": "estimated"
+   "confidence": "estimated",
+   "tps": 9.0,
+   "ttft": 4.14
   },
   {
    "match": "gpt-5-6-luna",
@@ -5712,8 +5452,8 @@
     "max": 60.0
    },
    "confidence": "estimated",
-   "tps": 60.0,
-   "ttft": 2.0
+   "tps": 78.0,
+   "ttft": 1.96
   },
   {
    "match": "gpt-5-6-sol",
@@ -5726,8 +5466,8 @@
     "max": 300.0
    },
    "confidence": "estimated",
-   "tps": 71.0,
-   "ttft": 3.26
+   "tps": 68.0,
+   "ttft": 2.86
   },
   {
    "match": "gpt-5-6-terra",
@@ -5740,32 +5480,8 @@
     "max": 150.0
    },
    "confidence": "estimated",
-   "tps": 75.0,
-   "ttft": 2.15
-  },
-  {
-   "match": "gpt-5-chat-latest",
-   "total": {
-    "min": 300.0,
-    "max": 300.0
-   },
-   "active": {
-    "min": 30.0,
-    "max": 90.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "gpt-5-codex",
-   "total": {
-    "min": 300.0,
-    "max": 300.0
-   },
-   "active": {
-    "min": 30.0,
-    "max": 90.0
-   },
-   "confidence": "estimated"
+   "tps": 69.0,
+   "ttft": 1.62
   },
   {
    "match": "gpt-5-mini",
@@ -5778,8 +5494,8 @@
     "max": 70.0
    },
    "confidence": "estimated",
-   "tps": 101.0,
-   "ttft": 3.72
+   "tps": 81.5,
+   "ttft": 2.26
   },
   {
    "match": "gpt-5-mini-2025-08-07",
@@ -5792,8 +5508,8 @@
     "max": 70.0
    },
    "confidence": "estimated",
-   "tps": 101.0,
-   "ttft": 3.72
+   "tps": 81.5,
+   "ttft": 2.26
   },
   {
    "match": "gpt-5-nano",
@@ -5806,8 +5522,8 @@
     "max": 18.5
    },
    "confidence": "estimated",
-   "tps": 62.5,
-   "ttft": 6.93
+   "tps": 113.0,
+   "ttft": 2.72
   },
   {
    "match": "gpt-5-nano-2025-08-07",
@@ -5820,8 +5536,8 @@
     "max": 18.5
    },
    "confidence": "estimated",
-   "tps": 62.5,
-   "ttft": 6.93
+   "tps": 113.0,
+   "ttft": 2.72
   },
   {
    "match": "gpt-5-pro",
@@ -5834,8 +5550,8 @@
     "max": 1080.0
    },
    "confidence": "estimated",
-   "tps": 12.0,
-   "ttft": 21.83
+   "tps": 3.0,
+   "ttft": 11.57
   },
   {
    "match": "gpt-5-pro-2025-10-06",
@@ -5848,8 +5564,8 @@
     "max": 1080.0
    },
    "confidence": "estimated",
-   "tps": 12.0,
-   "ttft": 21.83
+   "tps": 3.0,
+   "ttft": 11.57
   },
   {
    "match": "gpt-5-search-api",
@@ -5886,8 +5602,50 @@
     "max": 112.0
    },
    "confidence": "estimated",
-   "tps": 57.0,
-   "ttft": 4.07
+   "tps": 53.0,
+   "ttft": 2.94
+  },
+  {
+   "match": "gpt-6-1-terra",
+   "total": {
+    "min": 187.5,
+    "max": 187.5
+   },
+   "active": {
+    "min": 18.75,
+    "max": 62.5
+   },
+   "confidence": "estimated",
+   "tps": 48.0,
+   "ttft": 2.17
+  },
+  {
+   "match": "gpt-6-2-astra",
+   "total": {
+    "min": 1200.0,
+    "max": 1200.0
+   },
+   "active": {
+    "min": 120.0,
+    "max": 400.0
+   },
+   "confidence": "estimated",
+   "tps": 34.0,
+   "ttft": 4.51
+  },
+  {
+   "match": "gpt-6-2-sol",
+   "total": {
+    "min": 375.0,
+    "max": 375.0
+   },
+   "active": {
+    "min": 38.0,
+    "max": 112.0
+   },
+   "confidence": "estimated",
+   "tps": 74.0,
+   "ttft": 2.56
   },
   {
    "match": "gpt-6-astra",
@@ -5900,8 +5658,8 @@
     "max": 500.0
    },
    "confidence": "estimated",
-   "tps": 35.8,
-   "ttft": 2.94
+   "tps": 46.0,
+   "ttft": 4.13
   },
   {
    "match": "gpt-6-luna",
@@ -5915,7 +5673,7 @@
    },
    "confidence": "estimated",
    "tps": 65.0,
-   "ttft": 2.6
+   "ttft": 2.17
   },
   {
    "match": "gpt-6-sol",
@@ -5928,8 +5686,8 @@
     "max": 112.0
    },
    "confidence": "estimated",
-   "tps": 74.0,
-   "ttft": 1.93
+   "tps": 89.0,
+   "ttft": 2.17
   },
   {
    "match": "gpt-oss-120b",
@@ -6214,30 +5972,6 @@
    },
    "confidence": "published",
    "note": "Kimi K3 2.8T/104B MoE (16 of 896 experts), Moonshot HF card https://huggingface.co/moonshotai/Kimi-K3 (linked from the Bedrock model card)"
-  },
-  {
-   "match": "labs-leanstral-1-5",
-   "total": {
-    "min": 119.0,
-    "max": 119.0
-   },
-   "active": {
-    "min": 6.5,
-    "max": 6.5
-   },
-   "confidence": "published"
-  },
-  {
-   "match": "labs-leanstral-1-5-1",
-   "total": {
-    "min": 119.0,
-    "max": 119.0
-   },
-   "active": {
-    "min": 6.5,
-    "max": 6.5
-   },
-   "confidence": "published"
   },
   {
    "match": "lfm-2-24b-a2b",
@@ -7012,8 +6746,8 @@
     "max": 14.0
    },
    "confidence": "published",
-   "tps": 77.0,
-   "ttft": 0.38
+   "tps": 79.0,
+   "ttft": 0.35
   },
   {
    "match": "ministral-14b-latest",
@@ -7077,8 +6811,8 @@
     "max": 3.32
    },
    "confidence": "published",
-   "tps": 131.0,
-   "ttft": 0.32
+   "tps": 186.0,
+   "ttft": 0.31
   },
   {
    "match": "ministral-3b-latest",
@@ -7103,8 +6837,8 @@
     "max": 8.02
    },
    "confidence": "published",
-   "tps": 81.5,
-   "ttft": 0.32
+   "tps": 89.0,
+   "ttft": 0.33
   },
   {
    "match": "ministral-8b-latest",
@@ -7239,8 +6973,8 @@
     "max": 41.0
    },
    "confidence": "estimated",
-   "tps": 59.2,
-   "ttft": 0.63
+   "tps": 66.5,
+   "ttft": 0.59
   },
   {
    "match": "mistral-large-3-675b",
@@ -7280,8 +7014,8 @@
     "max": 52.0
    },
    "confidence": "estimated",
-   "tps": 51.0,
-   "ttft": 1.11
+   "tps": 44.5,
+   "ttft": 1.06
   },
   {
    "match": "mistral-large-instruct-2407",
@@ -7298,16 +7032,16 @@
   {
    "match": "mistral-large-latest",
    "total": {
-    "min": 675.0,
-    "max": 675.0
+    "min": 1050.0,
+    "max": 1050.0
    },
    "active": {
-    "min": 41.0,
-    "max": 41.0
+    "min": 52.0,
+    "max": 52.0
    },
    "confidence": "estimated",
-   "tps": 52.0,
-   "ttft": 0.68
+   "tps": 51.0,
+   "ttft": 1.34
   },
   {
    "match": "mistral-medium",
@@ -7358,8 +7092,8 @@
     "max": 128.0
    },
    "confidence": "estimated",
-   "tps": 93.5,
-   "ttft": 0.36
+   "tps": 107.0,
+   "ttft": 0.48
   },
   {
    "match": "mistral-medium-latest",
@@ -7460,8 +7194,8 @@
     "max": 8.0
    },
    "confidence": "published",
-   "tps": 110.2,
-   "ttft": 0.44
+   "tps": 111.0,
+   "ttft": 0.49
   },
   {
    "match": "mistral-small-3-1-24b",
@@ -7840,114 +7574,6 @@
    },
    "confidence": "estimated",
    "note": "Amazon Nova Pro, undisclosed"
-  },
-  {
-   "match": "o1",
-   "total": {
-    "min": 440.0,
-    "max": 440.0
-   },
-   "active": {
-    "min": 44.0,
-    "max": 132.0
-   },
-   "confidence": "estimated",
-   "tps": 111.5,
-   "ttft": 0.96
-  },
-  {
-   "match": "o1-2024-12-17",
-   "total": {
-    "min": 440.0,
-    "max": 440.0
-   },
-   "active": {
-    "min": 44.0,
-    "max": 132.0
-   },
-   "confidence": "estimated",
-   "tps": 111.5,
-   "ttft": 0.96
-  },
-  {
-   "match": "o3-mini",
-   "total": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "active": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "confidence": "estimated",
-   "tps": 142.0,
-   "ttft": 4.49
-  },
-  {
-   "match": "o3-mini-2025-01-31",
-   "total": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "active": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "confidence": "estimated",
-   "tps": 142.0,
-   "ttft": 4.49
-  },
-  {
-   "match": "o4-mini",
-   "total": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "active": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "confidence": "estimated",
-   "tps": 93.0,
-   "ttft": 3.4
-  },
-  {
-   "match": "o4-mini-2025-04-16",
-   "total": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "active": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "confidence": "estimated",
-   "tps": 93.0,
-   "ttft": 3.4
-  },
-  {
-   "match": "o4-mini-deep-research",
-   "total": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "active": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "o4-mini-deep-research-2025-06-26",
-   "total": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "active": {
-    "min": 8.0,
-    "max": 28.0
-   },
-   "confidence": "estimated"
   },
   {
    "match": "olmo-3-32b",
@@ -8965,54 +8591,6 @@
    "note": "Mistral NeMo 12B finetune, HF card"
   },
   {
-   "match": "voxtral-mini-2602",
-   "total": {
-    "min": 4.68,
-    "max": 4.68
-   },
-   "active": {
-    "min": 4.68,
-    "max": 4.68
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "voxtral-mini-latest",
-   "total": {
-    "min": 4.68,
-    "max": 4.68
-   },
-   "active": {
-    "min": 4.68,
-    "max": 4.68
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "voxtral-small-2507",
-   "total": {
-    "min": 24.3,
-    "max": 24.3
-   },
-   "active": {
-    "min": 24.3,
-    "max": 24.3
-   },
-   "confidence": "estimated"
-  },
-  {
-   "match": "voxtral-small-latest",
-   "total": {
-    "min": 24.3,
-    "max": 24.3
-   },
-   "active": {
-    "min": 24.3,
-    "max": 24.3
-   },
-   "confidence": "estimated"
-  },
-  {
    "match": "wizardlm-2-8x22b",
    "total": {
     "min": 141,
@@ -9047,7 +8625,9 @@
     "min": 40.0,
     "max": 40.0
    },
-   "confidence": "published"
+   "confidence": "published",
+   "tps": 90,
+   "ttft": 0.96
   },
   {
    "match": "zai-glm-5-3",
@@ -9059,7 +8639,23 @@
     "min": 40.0,
     "max": 40.0
    },
-   "confidence": "published"
+   "confidence": "published",
+   "tps": 100,
+   "ttft": 1.14
+  },
+  {
+   "match": "zai-glm-5-3-flash",
+   "total": {
+    "min": 320.0,
+    "max": 320.0
+   },
+   "active": {
+    "min": 18.0,
+    "max": 18.0
+   },
+   "confidence": "estimated",
+   "tps": 104,
+   "ttft": 1.15
   },
   {
    "match": "zai-glm-latest",
