@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "mlco2/ecologits@0.12.0",
- "generated": "2026-11-30",
+ "generated": "2026-12-14",
  "defaults": {
   "zone": "WOR",
   "pue": {
@@ -1400,6 +1400,20 @@
    "zone": "USA",
    "provider": "workers-ai"
   },
+  "amazon/ergo-1.0": {
+   "total": {
+    "min": 1100,
+    "max": 1100
+   },
+   "active": {
+    "min": 55,
+    "max": 55
+   },
+   "confidence": "published",
+   "source": "curated:ergo-1-0",
+   "zone": "USA",
+   "provider": "bedrock-runtime"
+  },
   "baai/bge-base-en-v1.5": {
    "skip": true,
    "source": "task:Text Embeddings"
@@ -1477,6 +1491,20 @@
    "source": "curated:devstral-2-123b",
    "zone": "USA",
    "provider": "bedrock-mantle"
+  },
+  "ergo-1.0": {
+   "total": {
+    "min": 1100,
+    "max": 1100
+   },
+   "active": {
+    "min": 55,
+    "max": 55
+   },
+   "confidence": "published",
+   "source": "curated:ergo-1-0",
+   "zone": "USA",
+   "provider": "bedrock-runtime"
   },
   "flux-1-schnell": {
    "skip": true,
@@ -1578,7 +1606,7 @@
    "confidence": "published",
    "source": "curated:glm-4-7-flash",
    "zone": "USA",
-   "provider": "workers-ai"
+   "provider": "bedrock-mantle"
   },
   "glm-5": {
    "total": {
@@ -1676,7 +1704,7 @@
    "confidence": "published",
    "source": "ecologits:gpt-oss-120b",
    "zone": "USA",
-   "provider": "workers-ai"
+   "provider": "bedrock-mantle"
   },
   "gpt-oss-20b": {
    "total": {
@@ -1690,7 +1718,7 @@
    "confidence": "published",
    "source": "ecologits:gpt-oss-20b",
    "zone": "USA",
-   "provider": "workers-ai"
+   "provider": "bedrock-mantle"
   },
   "gpt-oss-safeguard-120b": {
    "total": {
@@ -2138,7 +2166,7 @@
    "confidence": "published",
    "source": "ecologits:gpt-oss-120b",
    "zone": "USA",
-   "provider": "workers-ai"
+   "provider": "bedrock-mantle"
   },
   "openai/gpt-oss-20b": {
    "total": {
@@ -2152,7 +2180,7 @@
    "confidence": "published",
    "source": "ecologits:gpt-oss-20b",
    "zone": "USA",
-   "provider": "workers-ai"
+   "provider": "bedrock-mantle"
   },
   "openai/gpt-oss-safeguard-120b": {
    "total": {
@@ -2181,6 +2209,46 @@
    "source": "curated:gpt-oss-safeguard-20b",
    "zone": "USA",
    "provider": "bedrock-mantle"
+  },
+  "openai/whisper-large-v3-turbo": {
+   "skip": true,
+   "source": "task:Automatic Speech Recognition"
+  },
+  "pfnet/plamo-embedding-1b": {
+   "skip": true,
+   "source": "task:Text Embeddings"
+  },
+  "phonellm-mini-alpha-2": {
+   "total": {
+    "min": 30,
+    "max": 30
+   },
+   "active": {
+    "min": 3,
+    "max": 3
+   },
+   "confidence": "published",
+   "source": "curated:phonellm-mini-alpha-2",
+   "zone": "USA",
+   "provider": "workers-ai"
+  },
+  "pipecat-ai/phonellm-mini-alpha-2": {
+   "total": {
+    "min": 30,
+    "max": 30
+   },
+   "active": {
+    "min": 3,
+    "max": 3
+   },
+   "confidence": "published",
+   "source": "curated:phonellm-mini-alpha-2",
+   "zone": "USA",
+   "provider": "workers-ai"
+  },
+  "plamo-embedding-1b": {
+   "skip": true,
+   "source": "task:Text Embeddings"
   },
   "qwen2.5-coder-32b-instruct": {
    "total": {
@@ -2332,7 +2400,7 @@
    "confidence": "published",
    "source": "curated:glm-4-7-flash",
    "zone": "USA",
-   "provider": "workers-ai"
+   "provider": "bedrock-mantle"
   },
   "zhipuai/glm-5": {
    "total": {
@@ -3687,6 +3755,19 @@
    },
    "confidence": "published",
    "note": "Mistral Small 24B finetune, HF card"
+  },
+  {
+   "match": "ergo-1-0",
+   "total": {
+    "min": 1100,
+    "max": 1100
+   },
+   "active": {
+    "min": 55,
+    "max": 55
+   },
+   "confidence": "published",
+   "note": "Amazon Ergo 1.1T/55B MoE (8 of 256 experts), HF card https://huggingface.co/Amazon-FMR/Ergo. Curated because HF safetensors count packed MXFP4 experts, which the automatic derivation misreads"
   },
   {
    "match": "ernie-4-5-vl-424b-a47b",
@@ -7940,6 +8021,19 @@
    },
    "confidence": "published",
    "note": "Phi-4 14.7B dense, HF card"
+  },
+  {
+   "match": "phonellm-mini-alpha-2",
+   "total": {
+    "min": 30,
+    "max": 30
+   },
+   "active": {
+    "min": 3,
+    "max": 3
+   },
+   "confidence": "published",
+   "note": "Pipecat PhoneLLM Mini Alpha 2, full-parameter fine-tune of Nemotron-3 Nano 30B-A3B (same architecture), HF card https://huggingface.co/pipecat-ai/phonellm-mini-alpha-2"
   },
   {
    "match": "pixtral-large",
