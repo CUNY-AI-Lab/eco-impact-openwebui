@@ -90,7 +90,9 @@ jobs:
 
       - name: Track unresolved models
         # Only after a completed build: a crashed sync must not close the issue.
-        if: always() && (steps.sync.outputs.code == '0' || steps.sync.outputs.code == '3')
+        # The conclusion check matters: a skipped build has no code, and GitHub
+        # evaluates null == '0' as true.
+        if: always() && steps.sync.conclusion != 'skipped' && (steps.sync.outputs.code == '0' || steps.sync.outputs.code == '3')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
