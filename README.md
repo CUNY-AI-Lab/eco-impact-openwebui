@@ -90,6 +90,9 @@ WebUI**. The job:
 5. keeps one open issue labelled `eco-registry` listing models it could not
    resolve, with a stub to fill in.
 
+If the job fails, it opens an issue labelled `eco-registry-failure` that links
+the run, and closes it when the job next passes.
+
 Those unresolved models keep working with the flagged generic estimate. To fix
 one, add an entry to [`scripts/eco-extra-patterns.json`](scripts/eco-extra-patterns.json)
 on `main` (use `"exact_only": true` for ids too generic for substring matching)
