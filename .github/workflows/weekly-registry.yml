@@ -5,7 +5,8 @@ name: weekly registry
 # (the filter fetches it from there). `main` is protected, so the data lives on
 # its own branch. When the validation gate holds a change for review, the build
 # goes to a review branch and the tracking issue (label "eco-registry") links
-# the diff. Unresolved models are listed in the same issue.
+# the diff. Unresolved models are listed in the same issue. A failed run opens a
+# separate issue (label "eco-registry-failure") that closes on the next success.
 #
 # Bootstrap (once): the `registry` branch must exist and contain eco_models.json,
 # e.g. an orphan branch seeded from examples/eco_models.json.
@@ -108,4 +109,47 @@ jobs:
             fi
           elif [ -n "$issue" ]; then
             gh issue close "$issue" --comment "All Gateway models resolved in the $(date -u +%F) sync."
+          fi
+
+  # A failed run would otherwise leave only an email to whoever triggered it.
+  # Uses its own label so "Track unresolved models" never edits or closes this issue.
+  report:
+    needs: sync
+    if: always() && (needs.sync.result == 'failure' || needs.sync.result == 'success')
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      RESULT: ${{ needs.sync.result }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: Open, update or close the failure issue
+        run: |
+          set -euo pipefail
+          label=eco-registry-failure
+          issue=$(gh issue list --label "$label" --state open --json number --jq '.[0].number // empty')
+          if [ "$RESULT" = success ]; then
+            if [ -n "$issue" ]; then
+              gh issue close "$issue" --comment "The weekly registry job passed: $RUN_URL"
+            fi
+            exit 0
+          fi
+          step=$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID/attempts/$GITHUB_RUN_ATTEMPT/jobs" \
+            --jq '[.jobs[] | select(.name == "sync") | .steps[] | select(.conclusion == "failure") | .name] | first // empty') || step=""
+          {
+            echo "The weekly registry job failed, so this run may not have updated the registry."
+            echo
+            echo "- Run: $RUN_URL"
+            echo "- First failed step: \`${step:-unknown}\`"
+            echo
+            echo "See [\`AGENTS.md\`](https://github.com/$GH_REPO/blob/main/AGENTS.md) for the fix. This issue closes when the job next passes."
+          } > body.md
+          if [ -n "$issue" ]; then
+            gh issue comment "$issue" --body-file body.md
+          else
+            gh label create "$label" --color d73a4a --description "Weekly registry job failed" 2>/dev/null || true
+            gh issue create --label "$label" --title "Weekly registry job failed" --body-file body.md
           fi

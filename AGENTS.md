@@ -7,8 +7,8 @@ Read [`README.md`](README.md) for what the filter, the weekly registry and the
 
 The weekly registry job runs `pip-audit` before it builds. One new advisory
 against a pinned package, even a development-only one, stops the registry from
-updating, and a run that fails this early opens no issue. So with every change
-to this repository:
+updating. A failed run opens an issue labelled `eco-registry-failure`, which
+closes when the job next passes. With every change to this repository:
 
 1. **Check the last weekly run.** If it failed, find out why and fix it, or tell
    the person you are working for.
