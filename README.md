@@ -161,6 +161,9 @@ python3.11 -m venv .venv
 The tests include golden values computed with the real EcoLogits library, so
 the vendored math is verified to reproduce upstream outputs exactly.
 
+With every change, also check the last weekly registry run and the dependency
+audits; [`AGENTS.md`](AGENTS.md) has the steps.
+
 ## TypeScript package
 
 [`packages/cail-eco`](packages/cail-eco) (`@cuny-ai-lab/cail-eco`) is a
