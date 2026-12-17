@@ -142,6 +142,18 @@ def test_no_version_bleed():
     assert e is None and "no curated entry" in why
 
 
+def test_deepseek_v4_1_flash_releases_are_curated():
+    with open(os.path.join(HERE, "scripts", "eco-extra-patterns.json")) as fh:
+        extras = {sync.normalize(e["match"]): e for e in json.load(fh)}
+
+    for model_id in ("deepseek-v4.1-flash-1017", "deepseek-v4.1-flash-1214"):
+        entry, why = sync.resolve_row(row(model_id), extras, {}, no_hf)
+        assert why is None, model_id
+        assert entry["total"] == {"min": 552, "max": 552}
+        assert entry["active"] == {"min": 13.5, "max": 16.9}
+        assert entry["confidence"] == "derived"
+
+
 def test_published_glm_5_3_variants_are_curated():
     with open(os.path.join(HERE, "scripts", "eco-extra-patterns.json")) as fh:
         extras = {sync.normalize(e["match"]): e for e in json.load(fh)}
