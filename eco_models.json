@@ -1,7 +1,7 @@
 {
  "version": 2,
  "source": "mlco2/ecologits@0.12.0",
- "generated": "2026-12-14",
+ "generated": "2026-12-17",
  "defaults": {
   "zone": "WOR",
   "pue": {
@@ -1464,6 +1464,20 @@
    "zone": "USA",
    "provider": "workers-ai"
   },
+  "deepseek-v4.1-flash-1214": {
+   "total": {
+    "min": 552,
+    "max": 552
+   },
+   "active": {
+    "min": 13.5,
+    "max": 16.9
+   },
+   "confidence": "derived",
+   "source": "curated:deepseek-v4-1-flash-1214",
+   "zone": "USA",
+   "provider": "workers-ai"
+  },
   "deepseek/deepseek-v4.1-flash-1017": {
    "total": {
     "min": 552,
@@ -1475,6 +1489,20 @@
    },
    "confidence": "derived",
    "source": "curated:deepseek-v4-1-flash-1017",
+   "zone": "USA",
+   "provider": "workers-ai"
+  },
+  "deepseek/deepseek-v4.1-flash-1214": {
+   "total": {
+    "min": 552,
+    "max": 552
+   },
+   "active": {
+    "min": 13.5,
+    "max": 16.9
+   },
+   "confidence": "derived",
+   "source": "curated:deepseek-v4-1-flash-1214",
    "zone": "USA",
    "provider": "workers-ai"
   },
@@ -3655,6 +3683,19 @@
    },
    "confidence": "derived",
    "note": "DeepSeek-V4.1-Flash-1017: 552B backbone per the DeepSeek/Cloudflare description; active from HF config 1bae0e1 (40 MoE layers, 384 routed experts, 6 per token, hidden 5120, expert width 2304), 552B minus unselected experts, stored as 80-100%. Curated because HF safetensors (763B) count packed FP4 experts and Engram tables, which the automatic derivation would misread"
+  },
+  {
+   "match": "deepseek-v4-1-flash-1214",
+   "total": {
+    "min": 552,
+    "max": 552
+   },
+   "active": {
+    "min": 13.5,
+    "max": 16.9
+   },
+   "confidence": "derived",
+   "note": "DeepSeek-V4.1-Flash-1214: HF config 1589eba is identical to 1017's, so the same 552B backbone and 80-100% active range apply. Curated for the same reason as 1017: HF safetensors (763B) count packed FP4 experts and Engram tables"
   },
   {
    "match": "deepseek-v4-flash",
